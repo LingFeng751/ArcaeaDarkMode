@@ -25,6 +25,7 @@
 * Android 7+ 
 
 ## 下载方式
+* 从QQ群`1031228668`获取
 * 从[Releases](https://github.com/LingFeng751/ArcaeaDarkMode/releases)获取  
 * 从[123网盘](https://1845241401.share.123pan.cn/123pan/HOGzTd-G9kcH)中获取（每月每账号网页端10GB、客户端20GB下载不限速）
 * 从[123网盘备用链接](https://www.123684.com/s/HOGzTd-lY27H)中获取（每月每账号网页端10GB、客户端20GB下载不限速）
